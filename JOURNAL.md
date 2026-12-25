@@ -36,14 +36,14 @@ Timelapse: https://lapse.hackclub.com/timelapse/cB05Z1RV7Ny2
 **Total time spent: 4h**
 
 # December 26, 2026: Schematic and PCB revamp + Cad base refined !!
-<!-- fabricate:entry 7801 -->
+<!-- fabricate:entry 7802 -->
 
 ## _Well......_
 I was going to complete most of the CAD today but like i found a REALLY REALLY interesting inspiration for a backlit hackpad , [here is the github repo , it is called stratum](https://github.com/amperolithic/stratum-macropad)
 
 So i changed my *schematic* from 1 SK6812 MINI E-LED to 6 , each for one of my switches , in hopes to replicate the backlit effect .
 i noticed while making the case that the *diodes and OLED were clipping with the top part of the case* , so i voluntarily decided to shift the diodes under the OLED , and i will most probably keep that zone open unless i think of a better idea
-Re-routing the PCB was a pain because of so much components in such a small space , i had to learn how to use *vias* , and vias i did , alot and i mean alot of vias exist in my pcb , but its all routed nicely so its all good at the end .
+Re-routing the PCB was a pain because of so much components in such a small space , i had to learn how to use *vias* , and vias i did , alot and i mean alot of vias exist in my pcb , but its all routed nicely so its all good at the end . I also learnt about PWR_FLAGS in kicad schematics to signify power entry 
 The pcb NOW contains :
 
 - 6 cherry mx ( inspired ) switches
@@ -55,7 +55,12 @@ The pcb NOW contains :
 Well , CAD is next again ( Sandwich layout )
 Peace !
 
-Timelapse: https://lapse.hackclub.com/timelapse/_zbB_9etw-zp
+![](https://fabricate.hackclub-assets.com/1711ec90cb2e4a4fa643eb01080326672451b92cef48fee0e9745820c3921230/image-png/Screenshot%202026-12-26%20014632.png)
+![](https://fabricate.hackclub-assets.com/bc1aca43eefc5c637ce191260010d0b43ce7764971e7e501a9f1c62ea5297416/image-png/Screenshot%202026-12-26%20014643.png)
+![](https://fabricate.hackclub-assets.com/4f846380fb19d23b7a79a51636190a3243902c4de4f12be13de7ad000b59551d/image-png/Screenshot%202026-12-26%20014655.png)
+![](https://fabricate.hackclub-assets.com/a1353ae2e9674fa7491ff105ebbf8c3325d8a740e1e6319fb74f230e95b0a9e0/image-png/Screenshot%202026-12-26%20014815.png)
+
 Timelapse: https://lapse.hackclub.com/timelapse/D5qF4SfZKys_
+Timelapse: https://lapse.hackclub.com/timelapse/_zbB_9etw-zp
 
 **Total time spent: 1h 30m**
