@@ -3,7 +3,7 @@ title: "Deltapadv2"
 github: "https://github.com/bhuvan-rai/Deltapadv2"
 description: "A fully revamped from scratch version 2 of my old , unfinished deltapad v1 .\nA custom macropad/hackpad inspired off deltarune (initially)"
 created_at: "2026-12-23"
-total_time: "5h 30m"
+total_time: "7h 48m"
 ---
 
 # December 24, 2026: PCB completed fully routed with custom additions , base done
@@ -64,3 +64,36 @@ Timelapse: https://lapse.hackclub.com/timelapse/D5qF4SfZKys_
 Timelapse: https://lapse.hackclub.com/timelapse/_zbB_9etw-zp
 
 **Total time spent: 1h 30m**
+
+# December 28, 2026: 3D CAD model Completed , hardware stuff is done!!
+<!-- fabricate:entry 8319 -->
+
+## Considering only my CAD stuff was left , i went full force into making the CAD model !!
+
+- experimented with **appearances and modify edge settings** to give a nice cool look to the model
+- fixed all layout issues , especially the Diode and Oled zone . For that , i decided to add a grid like pattern on the 3d model above the diodes !! ( it looks cool )
+- added 3d model of keys over switches , aswell as the **new REVAMPED PCB**'s 3d model from previous Devlog , replacing the old one .
+- experimented with screws , lengths .... took me a LOT of time to research the dimensions of screws i would be using 
+_( cause i don't have a caliper , a plastic scale can only get you so far )_
+but at the end of the day , i was able to add perfect holes to my design.
+
+i hate how FUSION does not allow you to add heat set insert 3D models on free plan , now my screws are technically floating but its not like the screws will be 3d printed lol .
+
+I learnt about how to use the heat set inserts and its safe to say , they are really useful . i have 5mm OD heat set inserts , so i decided to go with a 4mm hole ( the screws aren't 5mm fully , they tend to go from 5 to 4mm , which is the OD of its bottom )
+
+i also decided to format my project folder and github to be better for _ship-purposes_
+
+~well , regardless of it all , My **CAD + PCB** are ready !!!  
+This concludes the HARDWARE part . the only thing left is a nice BOM , cost of production , README and firmware .
+
+Thank you for reading this , 
+Peace!
+
+![](https://fabricate.hackclub-assets.com/7454baff06f876b0d563f255fd1843e6c252adffc18cee778f18d49e0bb950a4/image-png/ASSEMBLED%20CASE.png)
+![](https://fabricate.hackclub-assets.com/3cd69361195ec02fccb3dc54928844bef0115bebab438ebf37ad8e32358872cc/image-png/Case%20TOP%2BBOTTOM.png)
+![](https://fabricate.hackclub-assets.com/3b73e749c133ffc2a30efe71f7cfa09023e80b8a1ffe37360feef74ee5c10c9e/image-jpeg/WhatsApp%20Image%202026-12-28%20at%2023.31.24%20%281%29.jpeg)
+
+Timelapse: https://lapse.hackclub.com/timelapse/qB6nnqlFhOJP
+Timelapse: https://lapse.hackclub.com/timelapse/HGtiCz423SwY
+
+**Total time spent: 2h 18m**
