@@ -2617,7 +2617,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:SK6812MINI-E_fixed"
+		(property "Footprint" "deltapadv2:SK6812MINI-E_fixed"
 			(at 129.54 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -3204,7 +3204,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:SK6812MINI-E_fixed"
+		(property "Footprint" "deltapadv2:SK6812MINI-E_fixed"
 			(at 147.32 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -3580,7 +3580,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:SK6812MINI-E_fixed"
+		(property "Footprint" "deltapadv2:SK6812MINI-E_fixed"
 			(at 58.42 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -4167,7 +4167,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:SK6812MINI-E_fixed"
+		(property "Footprint" "deltapadv2:SK6812MINI-E_fixed"
 			(at 93.98 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -4938,7 +4938,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:SK6812MINI-E_fixed"
+		(property "Footprint" "deltapadv2:SK6812MINI-E_fixed"
 			(at 76.2 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -5184,7 +5184,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:SK6812MINI-E_fixed"
+		(property "Footprint" "deltapadv2:SK6812MINI-E_fixed"
 			(at 111.76 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -5506,7 +5506,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:XIAO-Generic-Hybrid-14P-2.54-21X17.8MM"
+		(property "Footprint" "deltapadv2:XIAO-Generic-Hybrid-14P-2.54-21X17.8MM"
 			(at 68.58 63.5 0)
 			(hide yes)
 			(show_name no)

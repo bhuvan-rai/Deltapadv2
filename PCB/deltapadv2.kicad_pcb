@@ -87,7 +87,7 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "footprints:SK6812MINI-E_fixed"
+	(footprint "deltapadv2:SK6812MINI-E_fixed"
 		(layer "F.Cu")
 		(uuid "064d5bbc-866a-4a80-9952-cc9e46ec3758")
 		(at 179 123.5)
@@ -141,7 +141,7 @@
 			)
 		)
 		(property "Field4" "1"
-			(at -2.499999 -2.102842 90)
+			(at -2.499999 -2.102842 270)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "18e9a2b9-dfca-4a15-8bb1-fbc3a7f53b37")
@@ -480,15 +480,15 @@
 			(uuid "b96708e9-4a02-4653-beb5-b9f7f555815a")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/BHUVAN/Desktop/customkicad imports/3D models/LED_SK6812MINI-E.step"
+		(model "${KISYS3DMOD}/LED_SMD.3dshapes/LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm.wrl"
 			(offset
-				(xyz 0 5.2 0.11)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -1388,7 +1388,7 @@
 			)
 		)
 	)
-	(footprint "footprints:SK6812MINI-E_fixed"
+	(footprint "deltapadv2:SK6812MINI-E_fixed"
 		(layer "F.Cu")
 		(uuid "341ee709-6522-4383-9d34-b65e277fa6fc")
 		(at 160 104.5)
@@ -1442,7 +1442,7 @@
 			)
 		)
 		(property "Field4" "1"
-			(at -2.499999 -2.102842 90)
+			(at -2.499999 -2.102842 270)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "7d550ca3-2420-4a98-88f5-83bcf4ff9a99")
@@ -1781,19 +1781,19 @@
 			(uuid "ce9ca6da-76a7-4fe0-9348-f4d45f319e35")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/BHUVAN/Desktop/customkicad imports/3D models/LED_SK6812MINI-E.step"
+		(model "${KISYS3DMOD}/LED_SMD.3dshapes/LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm.wrl"
 			(offset
-				(xyz 0 5.2 0.11)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
-	(footprint "footprints:SK6812MINI-E_fixed"
+	(footprint "deltapadv2:SK6812MINI-E_fixed"
 		(layer "F.Cu")
 		(uuid "413cb24c-796c-44de-9262-2fea0735e34d")
 		(at 179 104.5)
@@ -2186,19 +2186,19 @@
 			(uuid "2a77e310-b4ff-4b25-9337-4df677b53e8c")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/BHUVAN/Desktop/customkicad imports/3D models/LED_SK6812MINI-E.step"
+		(model "${KISYS3DMOD}/LED_SMD.3dshapes/LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm.wrl"
 			(offset
-				(xyz 0 5.2 0.11)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
-	(footprint "footprints:SK6812MINI-E_fixed"
+	(footprint "deltapadv2:SK6812MINI-E_fixed"
 		(layer "F.Cu")
 		(uuid "426f02c7-0ae1-4e27-8e20-910bd4fc2171")
 		(at 140.5 123.5)
@@ -2252,7 +2252,7 @@
 			)
 		)
 		(property "Field4" "1"
-			(at -2.499999 -2.102842 90)
+			(at -2.499999 -2.102842 270)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "8cdabcc7-7612-4c3d-89c1-f6ad0bf3261a")
@@ -2591,15 +2591,15 @@
 			(uuid "5f719298-2fd1-49cb-8cb2-f43c74d48fca")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/BHUVAN/Desktop/customkicad imports/3D models/LED_SK6812MINI-E.step"
+		(model "${KISYS3DMOD}/LED_SMD.3dshapes/LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm.wrl"
 			(offset
-				(xyz 0 5.2 0.11)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -4295,7 +4295,7 @@
 			)
 		)
 	)
-	(footprint "footprints:SK6812MINI-E_fixed"
+	(footprint "deltapadv2:SK6812MINI-E_fixed"
 		(layer "F.Cu")
 		(uuid "a9fa6700-d632-41a7-aa3e-313137233ed7")
 		(at 140.5 104.5)
@@ -4349,7 +4349,7 @@
 			)
 		)
 		(property "Field4" "1"
-			(at -2.499999 -2.102842 90)
+			(at -2.499999 -2.102842 270)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "5d27cf20-f33e-4381-8a01-93e96a914c9e")
@@ -4688,15 +4688,15 @@
 			(uuid "9259589c-0079-47a6-8bd8-6b2d0d2ad73a")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/BHUVAN/Desktop/customkicad imports/3D models/LED_SK6812MINI-E.step"
+		(model "${KISYS3DMOD}/LED_SMD.3dshapes/LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm.wrl"
 			(offset
-				(xyz 0 5.2 0.11)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -4867,7 +4867,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "footprints:SK6812MINI-E_fixed"
+	(footprint "deltapadv2:SK6812MINI-E_fixed"
 		(layer "F.Cu")
 		(uuid "b2dea244-d003-4e86-ac15-016546de6d04")
 		(at 160.5 123.5)
@@ -4921,7 +4921,7 @@
 			)
 		)
 		(property "Field4" "1"
-			(at -2.499999 -2.102842 90)
+			(at -2.499999 -2.102842 270)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "fb38628a-cc63-49c8-8059-cff2ab5ae8e8")
@@ -5260,19 +5260,19 @@
 			(uuid "b192f435-e381-4321-be25-c10c8a1eb017")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/BHUVAN/Desktop/customkicad imports/3D models/LED_SK6812MINI-E.step"
+		(model "${KISYS3DMOD}/LED_SMD.3dshapes/LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm.wrl"
 			(offset
-				(xyz 0 5.2 0.11)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
-	(footprint "footprints:XIAO-Generic-Hybrid-14P-2.54-21X17.8MM"
+	(footprint "deltapadv2:XIAO-Generic-Hybrid-14P-2.54-21X17.8MM"
 		(layer "F.Cu")
 		(uuid "c4516b5f-e202-480f-b4d4-d3476017411a")
 		(at 139 67.5)
@@ -8329,17 +8329,6 @@
 			(uuid "3beb26ec-aaea-4da0-af0e-45f3c2ac9d7b")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/BHUVAN/Desktop/customkicad imports/3D models/Seeed Studio XIAO RP2040 v26.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
