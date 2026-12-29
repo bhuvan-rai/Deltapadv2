@@ -88,6 +88,11 @@ lioncircuits ( which is cheaper for me ) :
 
 ## EXTRA
 
+AI Disclosure:
+During this project, I used AI to 
+- help with debugging schematic electrical errors , which helped me understand the usage of PWR_FLAGS as an important power symbol to add alongside gnd and power inputs . 
+- Understand heat-set insert placement , and figure out how to places holes in FUSION360 with valid ISO type , aswell as how to place vias in KiCad while routing
+
 pretty proud of this project , aswell as this readme .... took me a whole evening to write and organise all stuff oh my days
 im so glad i was able to make this regardless of all the problems i faced in my way
 god bless , peace !
