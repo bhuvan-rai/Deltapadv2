@@ -48,7 +48,7 @@ i'm giving ALL Screw and Heat-set insert data i found and used just incase anyon
 I used MX_Cherry for the keyswitch footprints
 ( i love honey bee from Bee swarm simulator )
 ## Firmware Overview:
-This hackpad uses KMK firmware for everything.
+This hackpad uses KMK firmware for everything , so CircuitPython is needed
 
 - 2 out of 6 keys currently act as shortcuts , the 3rd one opens my github page !!
 - Will add the OLED display later , so i removed the useless display modules
