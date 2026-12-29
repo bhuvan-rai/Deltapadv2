@@ -12,8 +12,8 @@ EVERYTHING was made custom by me , from the pcb , to the cad , to the firmware _
 ## Features:
 
 - custom 3D printed CAD case with a top and bottom , secured with heat set inserts + screw!!
-- 128x32 OLED Display for cool purposes
-- SK6812 MINI-E LED for cool BACKLIT effect under the switches
+- 0.91in OLED Display for cool purposes (the pin order is GND-VCC-SCL-SDA, MAKE SURE YOUR PCB MATCHES)
+- SK6812 MINI-E LEDs for cool BACKLIT effect under the switches
 - Black Cherry Mx-style Keys , linear cuz satisfying
 
 ## CAD Model:
@@ -52,6 +52,7 @@ This hackpad uses KMK firmware for everything.
 
 - 3 out of 6 keys currently act as shortcuts .
 - Will tune the OLED display later
+- Cool Backlit control u can manage on the firmware easily , brightness and colour
 
 I might add more in the future! That's it for now
 ## BOM:
