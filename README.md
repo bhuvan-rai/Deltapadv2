@@ -50,11 +50,11 @@ I used MX_Cherry for the keyswitch footprints
 ## Firmware Overview:
 This hackpad uses KMK firmware for everything.
 
-- 3 out of 6 keys currently act as shortcuts .
-- Will tune the OLED display later
-- Cool Backlit control u can manage on the firmware easily , brightness and colour
+- 2 out of 6 keys currently act as shortcuts , the 3rd one opens my github page !!
+- Will add the OLED display later , so i removed the useless display modules
+- Cool Backlit control u can manage on the firmware easily , brightness and colour!
 
-I might add more in the future! That's it for now
+I might add more in the future to OLED and the last 3 keys ! That's it for now
 ## BOM:
 **QUICK summary : 1 build net cost : ~$39.86**
 ### --Required Components--
