@@ -1,6 +1,6 @@
 # Deltapadv2
 
-Deltapadv2 is the *FULLY Revamped/Remade and Improved version* of [deltapad](https://github.com/bhuvan-rai/Deltapad)
+Deltapadv2 is the *FULLY Revamped/Remade and Improved version , all from scratch*, of [deltapad](https://github.com/bhuvan-rai/Deltapad)
 
 ![Assembledcase](./Assets/Model(viewed%20from%20right).png)
 
@@ -18,13 +18,13 @@ EVERYTHING was made custom by me , from the pcb , to the cad , to the firmware _
 ## CAD Model:
 
 Everything fits together using 4 M3X4 heat set inserts and 4 M3X16 screws
-It has 2 separate pieces , TOP and BOTTOM
+It has 2 separate pieces , TOP and BOTTOM .
 
 | Assembled Case | Top + Bottom |
 |---| --- |
 |![Assembled Case image](./Assets/ASSEMBLED%20CASE.png) |![TOP+BOTTOM image](./Assets/Case%20TOP+BOTTOM.png)|
 
-i'm giving ALL Screw and heat set data i used so its easier to replicate :
+i'm giving ALL Screw and Heat-set insert data i found and used just incase anyone wants to replicate my build accurately:
 
 | | DATA | Screw | Heat-set Insert |
 | -------------| ------------- | ------------- | ------------- |
@@ -54,24 +54,19 @@ This hackpad uses KMK firmware for everything.
 
 I might add more in the future! That's it for now
 ## BOM:
-**QUICK summary : 
-2 build net cost : ~$48.5 ,
-1 build net cost : ~$31.7**
-- I need to make 2 builds , One required to Submit to University and one i can perhaps use as my portable macropad 
-
+**QUICK summary : 1 build net cost : ~$39.86**
 ### --Required Components--
 
 || Component | Qty per build | Best local link| Price / Qty | Ordered Qty | Total cost( + GST) |  |
 |-----------------|----------------------|---------------|------------------|-------------|----------------|------------|---|
 | 1 | TH 1N4148 Diodes | 6 | [Robu.in page](https://robu.in/product/1n4148-t50a-onsemi-100v-1v10ma-4ns-200ma-do-35-switching-diodes-rohs/) | ₹ 3.37 / 1  | 12 | ₹ 38.52||
-| 2 | SK6812 MINI-E LEDs | 6 | [digikey.in page](https://www.digikey.in/en/products/detail/adafruit-industries-llc/4960/14302512)| ₹ 276 / 10  | 20 ( need 12 ) | ₹ 552||
-| 3 | DSA Black white keycaps | 6 | [neomacro.in page](https://neomacro.in/products/dsa-blank-keycaps)| ₹ 3.37 / 10 | 20 ( need 12 ) | ₹ 340 ||
-| 4 | MX Cherry keyboard switches | 6 | [neomacro.in page](https://neomacro.in/products/cherry-mx-switches)| ₹ 335 / 10 | 20 ( need 12 ) | ₹ 670.00||
-| 5 | Seeed Xiao RP2040| 1 | [Thinkrobotics.com page](https://thinkrobotics.com/products/seeed-studio-xiao-rp2040) | ₹ 549 / 1 | 2 | ₹ 1,099.98 ||
+| 2 | SK6812 MINI-E LEDs | 6 | [digikey.in page](https://www.digikey.in/en/products/detail/adafruit-industries-llc/4960/14302512)| ₹ 276 / 10  | 20 | ₹ 552.00||
+| 3 | DSA Black white keycaps | 6 | [neomacro.in page](https://neomacro.in/products/dsa-blank-keycaps)| ₹ 3.37 / 10 | 10 | ₹ 200.60 ||
+| 4 | MX Cherry keyboard switches | 6 | [neomacro.in page](https://neomacro.in/products/cherry-mx-switches)| ₹ 335 / 10 | 10 | ₹ 395.30||
+| 5 | Seeed Xiao RP2040| 1 | [Thinkrobotics.com page](https://thinkrobotics.com/products/seeed-studio-xiao-rp2040) | ₹ 549 / 1 | 1 | ₹ 647.00 ||
 | 6 | 0.91inch OLED screen| 1 | [techdelivers.com page](https://techdelivers.com/0-91-inch-oled-lcd-display-module-blue-128x32-i2c-iic-serial)| ₹ 169 / 1   | 2 | ₹ 398.80 ||
-|  |||||Net Component cost ( 2 builds )| $33.69 |
-|  ||||| NET COST 2 BUILDS ( +PCB cost , $14.48)| $48.49|
-|  ||||| NET COST 1 BUILD ( +PCB cost , $14.48)| $31.65|
+|  ||||| Net Component Cost | $24.26 |
+|  ||||| NET COST 1 BUILD ( +PCB cost , $15)| $39.26 |
 
 
 ### --JLCPCB PCB Production--
