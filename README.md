@@ -22,8 +22,10 @@ It has 2 separate pieces , TOP and BOTTOM
 
 | Assembled Case | Top + Bottom |
 |---| --- |
-|![Assembled Case image]() |![TOP+BOTTOM image]()|
+|![Assembled Case image](./Assets/ASSEMBLED%20CASE.png) |![TOP+BOTTOM image](./Assets/Case%20TOP+BOTTOM.png)|
+
 i'm giving ALL Screw and heat set data i used so its easier to replicate :
+
 | | DATA | Screw | Heat-set Insert |
 | -------------| ------------- | ------------- | ------------- |
 | 1 | **Material** | Steel | Brass |
@@ -42,10 +44,7 @@ i'm giving ALL Screw and heat set data i used so its easier to replicate :
 
 ## PCB:
 ![PCB front image](./Assets/PCB.png)
-![PCB front image](./Assets/3DPCB_FRONT.png)
-
 I used MX_Cherry for the keyswitch footprints
-
 ( i love honey bee from Bee swarm simulator )
 ## Firmware Overview:
 This hackpad uses KMK firmware for everything.
@@ -56,7 +55,7 @@ This hackpad uses KMK firmware for everything.
 I might add more in the future! That's it for now
 ## BOM:
 **QUICK summary : 
-2 build net cost : ~$48.5
+2 build net cost : ~$48.5 ,
 1 build net cost : ~$31.7**
 - I need to make 2 builds , One required to Submit to University and one i can perhaps use as my portable macropad 
 
