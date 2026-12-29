@@ -3,7 +3,7 @@ title: "Deltapadv2"
 github: "https://github.com/bhuvan-rai/Deltapadv2"
 description: "A fully revamped from scratch version 2 of my old , unfinished deltapad v1 .\nA custom macropad/hackpad inspired off deltarune (initially)"
 created_at: "2026-12-23"
-total_time: "7h 48m"
+total_time: "8h 48m"
 ---
 
 # December 24, 2026: PCB completed fully routed with custom additions , base done
@@ -97,3 +97,35 @@ Timelapse: https://lapse.hackclub.com/timelapse/qB6nnqlFhOJP
 Timelapse: https://lapse.hackclub.com/timelapse/HGtiCz423SwY
 
 **Total time spent: 2h 18m**
+
+# December 30, 2026: Researched for BOM , Completed README , fixes
+<!-- fabricate:entry 8447 -->
+
+## I was finally able to get my build ready!
+Today i spent my whole day into fixing the lingering issues in my cad , then organizing my folders , then making my BOM with a ton of research , AND finally writing readme... Most of my time of today went into hackatime on vscode as compared Lapse as i mostly did typing stuff than hardware
+
+It was a really painful process  
+- I had to rewrite the BOM thrice , because i kept finding issues and more cost-effective options . I think the BOM as of right now is pretty decent , i tried to source cheaper but the sites looked shady and the SEEED xiao rp2040's especially looked off
+
+- The SK6812 mini e-leds were also a problem for me . 99% of Websites don't retail them in single or small batches , most were in batches of 50-100 ( and of course , i don't need 50 or 100 ) . But after research i found an _alright_ site which i have no choice but to trust
+
+- I found an insane site for the Key switches and the caps , no issues over there . Oled site is kinda sus but i think it will work out well
+
+- Diodes were easy aswell , since i just used the unique design number , 1N4148 on [Robu.in](https://robu.in/product/1n4148-t50a-onsemi-100v-1v10ma-4ns-200ma-do-35-switching-diodes-rohs/) and found them easily 
+
+- For pcb , both **JLCPCB** and the suggested **SEEED xiao fusion smthing pcb service** were wayy too expensive as compared to a local option in india called [LIONCIRCUITS](https://www.lioncircuits.com) , which seem pretty trustable . The lowest quote i could find for the pcb was $15 , which is lower than JLCPCB's net of **$18-20** . I did not even DARE to check SEEED fusion service cause the shipping alone was **$20+** to INDIA.
+All sites were showing 5 as minimum order quantity sadly . [Here is the BOM xlsx](https://github.com/bhuvan-rai/Deltapadv2/blob/main/bom.xlsx) , the csv also exists in the same directory but xlsx looks better ngl so i kept it
+
+**.. ANYWAYS !!!** everything is done , i am ready for a design review submission . Pretty proud of what Deltapadv2 has became .
+
+I DID face obstacles while making Deltapadv2 , maybe even more than OG broken Deltapad in july , but it is wayy more functional and useable now that i learnt how to use _FUSION and KiCad_, and its safe to say , this is my BEST hardware project yet , and i would love to build it.
+__"All my victories belong to God, and all my losses are mine alone"__ ( i wanted to end this journal with a cool quote )
+god bless , peace !
+
+![](https://fabricate.hackclub-assets.com/04af4f66054675c698f4eb3d36bd24680faf02b69432e01f4607886a83f50d19/image-png/Model%28viewed%20from%20right%29.png)
+![](https://fabricate.hackclub-assets.com/8d989a288b012133bd4469968feeb890b176532ffcd2146edb52c5ae4076ee04/image-jpeg/WhatsApp%20Image%202026-12-30%20at%2000.08.47.jpeg)
+![](https://fabricate.hackclub-assets.com/4b37fec0f4a27fe9335879adb69799ab3d17930bef36032c43dd8c680bc62bda/image-png/Screenshot%202026-12-30%20001131.png)
+
+Timelapse: https://lapse.hackclub.com/timelapse/yw9YITL7oYcA
+
+**Total time spent: 1h**
