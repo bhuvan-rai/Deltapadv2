@@ -75,6 +75,7 @@ I might add more in the future! That's it for now
 | ------------- | --------------- | --------------- | --------------- | --------------- |
 | JLCPCB  | ~$3.2 | $9.2 | ~$6.5-7.6 | ~$18.9-$20|
 | India , lioncircuits  | $14.8 | $0 | $0 |$14.8 |
+
 JLCPCB:
 ![JLCPCB cost image](./Assets/PCBcost.png)
 lioncircuits ( which is cheaper for me ) :
