@@ -1,6 +1,7 @@
 # Deltapadv2
+[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/bhuvan-rai/Deltapadv2/blob/main/PCB/deltapadv2.kicad_pcb)
 
-Deltapadv2 is the *FULLY Revamped/Remade and Improved version , all from scratch*, of [deltapad](https://github.com/bhuvan-rai/Deltapad)
+Deltapadv2 is the *FULLY Revamped/Remade and Improved version , all from scratch*, of the incomplete and broken [deltapad](https://github.com/bhuvan-rai/Deltapad)
 
 ![Assembledcase](./Assets/Model(viewed%20from%20right).png)
 
