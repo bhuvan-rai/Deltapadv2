@@ -1,7 +1,6 @@
 # Deltapadv2
-[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/bhuvan-rai/Deltapadv2/blob/main/PCB/deltapadv2.kicad_pcb)
 
-Deltapadv2 is the *FULLY Revamped/Remade and Improved version , all from scratch*, of the incomplete and broken [deltapad](https://github.com/bhuvan-rai/Deltapad)
+Deltapadv2 is the *FULLY Revamped/Remade and Improved version , all from scratch*, of [deltapad](https://github.com/bhuvan-rai/Deltapad)
 
 ![Assembledcase](./Assets/Model(viewed%20from%20right).png)
 
@@ -12,8 +11,8 @@ EVERYTHING was made custom by me , from the pcb , to the cad , to the firmware _
 ## Features:
 
 - custom 3D printed CAD case with a top and bottom , secured with heat set inserts + screw!!
-- 0.91in OLED Display for cool purposes (the pin order is GND-VCC-SCL-SDA, MAKE SURE YOUR PCB MATCHES)
-- SK6812 MINI-E LEDs for cool BACKLIT effect under the switches
+- 128x32 OLED Display for cool purposes
+- SK6812 MINI-E LED for cool BACKLIT effect under the switches
 - Black Cherry Mx-style Keys , linear cuz satisfying
 
 ## CAD Model:
@@ -48,35 +47,33 @@ i'm giving ALL Screw and Heat-set insert data i found and used just incase anyon
 I used MX_Cherry for the keyswitch footprints
 ( i love honey bee from Bee swarm simulator )
 ## Firmware Overview:
-This hackpad uses KMK firmware for everything , so CircuitPython is needed
+This hackpad uses KMK firmware for everything.
 
-- 2 out of 6 keys currently act as shortcuts , the 3rd one opens my github page !!
-- Will add the OLED display later , so i removed the useless display modules
-- Cool Backlit control u can manage on the firmware easily , brightness and colour!
+- 3 out of 6 keys currently act as shortcuts .
+- Will tune the OLED display later
 
-I might add more in the future to OLED and the last 3 keys ! That's it for now
+I might add more in the future! That's it for now
 ## BOM:
-**QUICK summary : 1 build net cost : ~$39.86**
+**QUICK summary : 1 build net cost : ~$41.2**
 ### --Required Components--
 
-|| Component | Qty per build | Best local link| Price / Qty | Ordered Qty | Total cost( + GST) |  |
-|-----------------|----------------------|---------------|------------------|-------------|----------------|------------|---|
-| 1 | TH 1N4148 Diodes | 6 | [Robu.in page](https://robu.in/product/1n4148-t50a-onsemi-100v-1v10ma-4ns-200ma-do-35-switching-diodes-rohs/) | ₹ 3.37 / 1  | 12 | ₹ 38.52||
-| 2 | SK6812 MINI-E LEDs | 6 | [digikey.in page](https://www.digikey.in/en/products/detail/adafruit-industries-llc/4960/14302512)| ₹ 276 / 10  | 20 | ₹ 552.00||
-| 3 | DSA Black white keycaps | 6 | [neomacro.in page](https://neomacro.in/products/dsa-blank-keycaps)| ₹ 3.37 / 10 | 10 | ₹ 200.60 ||
-| 4 | MX Cherry keyboard switches | 6 | [neomacro.in page](https://neomacro.in/products/cherry-mx-switches)| ₹ 335 / 10 | 10 | ₹ 395.30||
-| 5 | Seeed Xiao RP2040| 1 | [Thinkrobotics.com page](https://thinkrobotics.com/products/seeed-studio-xiao-rp2040) | ₹ 549 / 1 | 1 | ₹ 647.00 ||
-| 6 | 0.91inch OLED screen| 1 | [techdelivers.com page](https://techdelivers.com/0-91-inch-oled-lcd-display-module-blue-128x32-i2c-iic-serial)| ₹ 169 / 1   | 2 | ₹ 398.80 ||
-|  ||||| Net Component Cost | $24.26 |
-|  ||||| NET COST 1 BUILD ( +PCB cost , $15)| $39.26 |
+| ****  | **Component**| **Qty per build** | **Best local links**| **PricePER Unit ( INR )** | **Minumum Orderable quantity (MOQ)** | **Ordered Qty** | **Shipping** | **Total cost ( INR )** |
+|-------|--------|------|----------|--------------|-----------|----|-----------|-----------|
+| 1     | TH 1N4148 Diodes            | 6                 | [amazon.in page](https://www.amazon.in/gp/product/B0HTQFVHF1/ref=ox_sc_act_title_3?smid=A2CH1K87VKYXU8&psc=1) | ₹ 5.90                    | 10.00                                | 10.00           | ₹ 0.00       | ₹ 59.00                |
+| 2     | SK6812 MINI-E LEDs          | 6                 | [amazon.in page](https://www.amazon.in/gp/product/B0H7C6SDCG/ref=ox_sc_act_title_4?smid=A2YFKM42Q0HTNB&psc=1) | ₹ 79.70                   | 3.00                                 | 6.00            | ₹ 0.00       | ₹ 479.00               |
+| 3     | DSA Black white keycaps     | 6                 | [neomacro.in page](https://neomacro.in/products/dsa-blank-keycaps)                                              | ₹ 17.00                   | 10.00                                | 10.00           | ₹ 30.60      | ₹ 170.00               |
+| 4     | MX Cherry keyboard switches | 6                 | [neomacro.in page](https://neomacro.in/products/cherry-mx-switches)                                             | ₹ 33.50                   | 10.00                                | 10.00           | ₹ 60.30      | ₹ 335.00               |
+| 5     | Seeed Xiao RP2040           | 1                 | [amazon.in page](https://www.amazon.in/gp/product/B0FVF1V3P4/ref=ox_sc_act_title_2?smid=AJ6SIZC8YQDZX&th=1)   | ₹ 999.00                  | 1.00                                 | 1.00            | ₹ 0.00       | ₹ 999.00               |
+| 6     | 0.91inch OLED screen        | 1                 | [amazon.in page](https://www.amazon.in/gp/product/B0H595JTK9/ref=ox_sc_act_title_1?smid=A1EI3W38363ORB&psc=1) | ₹ 249.00                  | 1.00                                 | 1.00            | ₹ 0.00       | ₹ 249.00               |
+| 7     | PCB                         | 1                 | [lioncircuits home page](https://www.lioncircuits.com)                                                                | ₹ 244.00                  | 5.00                                 | 5.00            | ₹ 280.00     | ₹ 1,500.00             |
+| Total |||||||| ₹ 3,791.00 |
 
-
-### --JLCPCB PCB Production--
+### --EXTRA: PCB Production--
 *Minimum order quantity is 5 for both , i prefer lioncircuits cuz cheaper and local*
 | Method | Production Cost | Shipping | Estimated India Customs | Net Cost |
-| ------------- | --------------- | --------------- | --------------- | --------------- |
-| JLCPCB  | ~$3.2 | $9.2 | ~$6.5-7.6 | ~$18.9-$20|
-| India , lioncircuits  | $14.8 | $0 | $0 |$14.8 |
+| ------------- | -- | -- | -- | -- |
+| JLCPCB  | ~$3.2 | $9.2 | ~$6.5-7.6 + extra charges | ~$20+ |
+| India , lioncircuits  | $16 | $0 | $0 | $16 |
 JLCPCB:
 ![JLCPCB cost image](./Assets/PCBcost.png)
 lioncircuits ( which is cheaper for me ) :
@@ -89,11 +86,6 @@ lioncircuits ( which is cheaper for me ) :
 [Click here to access ALL my devlogs/journals to see how i made this](./JOURNAL.md)
 
 ## EXTRA
-
-AI Disclosure:
-During this project, I used AI to 
-- help with debugging schematic electrical errors , which helped me understand the usage of PWR_FLAGS as an important power symbol to add alongside gnd and power inputs . 
-- Understand heat-set insert placement , and figure out how to places holes in FUSION360 with valid ISO type , aswell as how to place vias in KiCad while routing
 
 pretty proud of this project , aswell as this readme .... took me a whole evening to write and organise all stuff oh my days
 im so glad i was able to make this regardless of all the problems i faced in my way
