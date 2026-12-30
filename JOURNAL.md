@@ -126,11 +126,6 @@ god bless , peace !
 ![](https://fabricate.hackclub-assets.com/04af4f66054675c698f4eb3d36bd24680faf02b69432e01f4607886a83f50d19/image-png/Model%28viewed%20from%20right%29.png)
 ![](https://fabricate.hackclub-assets.com/8d989a288b012133bd4469968feeb890b176532ffcd2146edb52c5ae4076ee04/image-jpeg/WhatsApp%20Image%202026-12-30%20at%2000.08.47.jpeg)
 ![](https://fabricate.hackclub-assets.com/547d67a3321f45b763a0134a7457f96d5dd45b4807a556394e8d038d78acf498/image-png/Screenshot%202026-12-30%20192719.png)
-![](https://fabricate.hackclub-assets.com/b4de4b16b37c081a230fd4a8f733bd11794cfa6f5ff822377a3c5932f1d045c7/image-png/Screenshot%202026-12-30%20172003.png)
-![](https://fabricate.hackclub-assets.com/900c0df98d964ec3b12b9ce17abf691ab26bfd3d824923a01c595be49cf9ed32/image-png/Screenshot%202026-12-30%20190906.png)
-![](https://fabricate.hackclub-assets.com/31b3d14c0a46dba771accea08d14c49265e750503d284e22d9fefdc224a98e54/image-png/Screenshot%202026-12-30%20190912.png)
-![](https://fabricate.hackclub-assets.com/1467d06e045fd25eb2a9a89c816c014db38b265e91dc60d0d043e4c59cef0a8a/image-png/Screenshot%202026-12-30%20190920.png)
-![](https://fabricate.hackclub-assets.com/01bececdaebd027eeb27e8f0d6664ac4c14f290de2df7b3c439dfc9000c0bf42/image-png/Screenshot%202026-12-30%20190933.png)
 
 Timelapse: https://lapse.hackclub.com/timelapse/yw9YITL7oYcA
 
