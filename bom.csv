@@ -1,10 +1,9 @@
-﻿,Component,Qty per build,Best local links,PricePER Unit ( INR ),Minumum Orderable quantity (MOQ),Ordered Qty,Shipping + GST ( INR ),Total cost ( INR )
-1,TH 1N4148 Diodes,6,https://robu.in/product/1n4148-t50a-onsemi-100v-1v10ma-4ns-200ma-do-35-switching-diodes-rohs/,₹ 3.37,1.00,12.00,₹ 0.00,₹ 40.44
-2,SK6812 MINI-E LEDs,6,https://www.digikey.in/en/products/detail/adafruit-industries-llc/4960/14302512,₹ 27.60,10.00,20.00,₹ 99.36,₹ 651.36
-3,DSA Black white keycaps,6,https://neomacro.in/products/dsa-blank-keycaps,₹ 17.00,10.00,10.00,₹ 30.60,₹ 200.60
-4,MX Cherry keyboard switches,6,ttps://neomacro.in/products/cherry-mx-switches,₹ 33.50,10.00,10.00,₹ 60.30,₹ 395.30
-5,Seeed Xiao RP2040,1,https://thinkrobotics.com/products/seeed-studio-xiao-rp2040,₹ 549.00,1.00,1.00,₹ 98.00,₹ 647.00
-6,0.91inch OLED screen,1,https://techdelivers.com/0-91-inch-oled-lcd-display-module-blue-128x32-i2c-iic-serial,₹ 169.00,1.00,2.00,₹ 62.00,₹ 400.00
-7,PCB ,1,https://www.lioncircuits.com,₹ 244.00,5.00,5.00,₹ 219.00,"₹ 1,439.00"
-NET COST 1 BUILD ,,,,,,,,"₹ 3,773.70"
-,,,,,,,,
+No.,Component,Qty per build,Best local links,PricePER Unit ( INR ),Minumum Orderable quantity (MOQ),Ordered Qty,Shipping + GST ( INR ),Total cost ( INR )
+1,TH 1N4148 Diodes,6,https://robu.in/product/1n4148-t50a-onsemi-100v-1v10ma-4ns-200ma-do-35-switching-diodes-rohs/,3.37,1,12,0,40.44
+2,SK6812 MINI-E LEDs,6,https://www.digikey.in/en/products/detail/adafruit-industries-llc/4960/14302512,27.6,10,20,99.36,651.36
+3,DSA Black white keycaps,6,https://neomacro.in/products/dsa-blank-keycaps,17,10,10,30.6,200.6
+4,MX Cherry keyboard switches,6,https://neomacro.in/products/cherry-mx-switches,33.5,10,10,60.3,395.3
+5,Seeed Xiao RP2040,1,https://thinkrobotics.com/products/seeed-studio-xiao-rp2040,549,1,1,98,647
+6,0.91inch OLED screen,1,https://techdelivers.com/0-91-inch-oled-lcd-display-module-blue-128x32-i2c-iic-serial,169,1,2,62,400
+7,PCB,1,https://www.lioncircuits.com,244,5,5,276,1500
+Total,,,,,,,,3834.7
