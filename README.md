@@ -47,11 +47,11 @@ i'm giving ALL Screw and Heat-set insert data i found and used just incase anyon
 I used MX_Cherry for the keyswitch footprints
 ( i love honey bee from Bee swarm simulator )
 ## Firmware Overview:
-This hackpad uses KMK firmware for everything.
+This hackpad uses KMK firmware for everything , hence CircuitPython is needed.
 
-- 3 out of 6 keys currently act as shortcuts .
+- 3 out of 6 keys currently act as shortcuts ( 2 key shortcuts , 1 link ( my github lol ) ) .
 - Will tune the OLED display later
-
+- Backlit control using variables ( brightness / control )
 I might add more in the future! That's it for now
 ## BOM:
 **QUICK summary : 1 build net cost : ~$41.2**
