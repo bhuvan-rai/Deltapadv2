@@ -105,16 +105,17 @@ Timelapse: https://lapse.hackclub.com/timelapse/HGtiCz423SwY
 Today i spent my whole day into fixing the lingering issues in my cad , then organizing my folders , then making my BOM with a ton of research , AND finally writing readme... Most of my time of today went into hackatime on vscode as compared Lapse as i mostly did typing stuff than hardware
 
 It was a really painful process  
-- I had to rewrite the BOM thrice , because i kept finding issues and more cost-effective options . I think the BOM as of right now is pretty decent , i tried to source cheaper but the sites looked shady and the SEEED xiao rp2040's especially looked off
+- I had to rewrite the BOM thrice , because i kept finding issues and more cost-effective options . I think the BOM as of right now is pretty decent , i tried to source cheaper but the sites looked shady and the SEEED xiao rp2040's especially looked off . I found it on Digikey but they were adding Rs1,200 onto the MRP cuz of international shipping , so i sourced it from amazon .
 
-- The SK6812 mini e-leds were also a problem for me . 99% of Websites don't retail them in single or small batches , most were in batches of 50-100 ( and of course , i don't need 50 or 100 ) . But after research i found an _alright_ site which i have no choice but to trust
+- The SK6812 mini e-leds were also a problem for me . 99% of Websites don't retail them in single or small batches , most were in batches of 50-100 ( and of course , i don't need 50 or 100 ) . I found the best deal on AMAZON , 3 pieces per purchase , so i will buy 2 ( since i need 6 eleds ONLY )
 
-- I found an insane site for the Key switches and the caps , no issues over there . Oled site is kinda sus but i think it will work out well
+- I found an insane site for the Key switches and the caps , no issues over there . Oled site is also amazon 
+( I prefer amazon as they 100% accept international cards , and free delivery 99% of the time)
 
-- Diodes were easy aswell , since i just used the unique design number , 1N4148 on [Robu.in](https://robu.in/product/1n4148-t50a-onsemi-100v-1v10ma-4ns-200ma-do-35-switching-diodes-rohs/) and found them easily 
+- Diodes were easy aswell on amazon , i just used the unique number ( 1N4148 ) and found them easily 
 
-- For pcb , both **JLCPCB** and the suggested **SEEED xiao fusion smthing pcb service** were wayy too expensive as compared to a local option in india called [LIONCIRCUITS](https://www.lioncircuits.com) , which seem pretty trustable . The lowest quote i could find for the pcb was $15 , which is lower than JLCPCB's net of **$18-20** . I did not even DARE to check SEEED fusion service cause the shipping alone was **$20+** to INDIA.
-All sites were showing 5 as minimum order quantity sadly . [Here is the BOM xlsx](https://github.com/bhuvan-rai/Deltapadv2/blob/main/bom.xlsx) , the csv also exists in the same directory but xlsx looks better ngl so i kept it
+- For pcb , both **JLCPCB** and the suggested **SEEED xiao fusion smthing pcb service** were wayy too expensive as compared to a local option in india called [LIONCIRCUITS](https://www.lioncircuits.com) , which seem pretty trustable . The lowest quote i could find for the pcb was $16 , which is lower than JLCPCB's net of **$20+ ( after customs )** . I did not even DARE to check SEEED fusion service cause the shipping alone was **$20+** to INDIA.
+All sites were showing 5 as minimum order quantity sadly . [Here is the BOM csv](https://github.com/bhuvan-rai/Deltapadv2/blob/main/bom.csv) .
 
 **.. ANYWAYS !!!** everything is done , i am ready for a design review submission . Pretty proud of what Deltapadv2 has became .
 
@@ -124,7 +125,12 @@ god bless , peace !
 
 ![](https://fabricate.hackclub-assets.com/04af4f66054675c698f4eb3d36bd24680faf02b69432e01f4607886a83f50d19/image-png/Model%28viewed%20from%20right%29.png)
 ![](https://fabricate.hackclub-assets.com/8d989a288b012133bd4469968feeb890b176532ffcd2146edb52c5ae4076ee04/image-jpeg/WhatsApp%20Image%202026-12-30%20at%2000.08.47.jpeg)
-![](https://fabricate.hackclub-assets.com/4b37fec0f4a27fe9335879adb69799ab3d17930bef36032c43dd8c680bc62bda/image-png/Screenshot%202026-12-30%20001131.png)
+![](https://fabricate.hackclub-assets.com/547d67a3321f45b763a0134a7457f96d5dd45b4807a556394e8d038d78acf498/image-png/Screenshot%202026-12-30%20192719.png)
+![](https://fabricate.hackclub-assets.com/b4de4b16b37c081a230fd4a8f733bd11794cfa6f5ff822377a3c5932f1d045c7/image-png/Screenshot%202026-12-30%20172003.png)
+![](https://fabricate.hackclub-assets.com/900c0df98d964ec3b12b9ce17abf691ab26bfd3d824923a01c595be49cf9ed32/image-png/Screenshot%202026-12-30%20190906.png)
+![](https://fabricate.hackclub-assets.com/31b3d14c0a46dba771accea08d14c49265e750503d284e22d9fefdc224a98e54/image-png/Screenshot%202026-12-30%20190912.png)
+![](https://fabricate.hackclub-assets.com/1467d06e045fd25eb2a9a89c816c014db38b265e91dc60d0d043e4c59cef0a8a/image-png/Screenshot%202026-12-30%20190920.png)
+![](https://fabricate.hackclub-assets.com/01bececdaebd027eeb27e8f0d6664ac4c14f290de2df7b3c439dfc9000c0bf42/image-png/Screenshot%202026-12-30%20190933.png)
 
 Timelapse: https://lapse.hackclub.com/timelapse/yw9YITL7oYcA
 
