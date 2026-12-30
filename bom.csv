@@ -1,11 +1,8 @@
-﻿,Component,Qty per build,Best local links,Price / Qty,Ordered Qty,Total cost( + 18% GST if applicable),
-1,TH 1N4148 Diodes,6,https://robu.in/product/1n4148-t50a-onsemi-100v-1v10ma-4ns-200ma-do-35-switching-diodes-rohs/,₹ 3.37 / 1 ,12,₹ 38.52,
-2,SK6812 MINI-E LEDs,6,https://www.digikey.in/en/products/detail/adafruit-industries-llc/4960/14302512,₹ 276 / 10,20,₹ 552,
-3,DSA Black white keycaps,6,https://neomacro.in/products/dsa-blank-keycaps,₹  170.00 / 10,10,₹ 201,
-4,MX Cherry keyboard switches,6,ttps://neomacro.in/products/cherry-mx-switches,₹ 335 / 10,10,₹ 395.30,
-5,Seeed Xiao RP2040,1,https://thinkrobotics.com/products/seeed-studio-xiao-rp2040,₹ 549 / 1,1,₹ 647.00,
-6,0.91inch OLED screen,1,https://techdelivers.com/0-91-inch-oled-lcd-display-module-blue-128x32-i2c-iic-serial,₹ 169 / 1,2,₹ 398.80,
-Net Component cost ,,,,,,$24.26,
-,,,,,,,
-"NET COST 1 BUILD ( +PCB cost , $15 for 5 pieces MOQ)",,,,,,$39.26,
-,,,,,,,
+﻿,Component,Qty per build,Best local links,Price / Qty,Ordered Qty,Shipping,Total cost( + 18% GST )
+1,TH 1N4148 Diodes,6,https://robu.in/product/1n4148-t50a-onsemi-100v-1v10ma-4ns-200ma-do-35-switching-diodes-rohs/,₹ 3.37 / 1 ,12,₹ 0.00,₹ 38.52
+2,SK6812 MINI-E LEDs,6,https://www.digikey.in/en/products/detail/adafruit-industries-llc/4960/14302512,₹ 276 / 10,20,₹ 0.00,₹ 552
+3,DSA Black white keycaps,6,https://neomacro.in/products/dsa-blank-keycaps,₹  170.00 / 10,10,₹ 0.00,₹ 201
+4,MX Cherry keyboard switches,6,https://neomacro.in/products/cherry-mx-switches,₹ 335 / 10,10,₹ 0.00,₹ 395.30
+5,Seeed Xiao RP2040,1,https://thinkrobotics.com/products/seeed-studio-xiao-rp2040,₹ 549 / 1,1,₹ 0.00,₹ 647.00
+6,0.91inch OLED screen,1,https://techdelivers.com/0-91-inch-oled-lcd-display-module-blue-128x32-i2c-iic-serial,₹ 169 / 1,2,₹ 0.00,₹ 398.80
+"NET COST 1 BUILD ( +PCB cost , $15 for 5 pieces MOQ)",,,,,,,$39.26
